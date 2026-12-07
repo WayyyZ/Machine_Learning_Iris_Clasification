@@ -63,15 +63,12 @@ The models were evaluated using:
 | Logistic Regression | 96.67%
 | Decision Tree | 100%
 
-## Key Findings
-- Petal Length and Petal Width show strong relationships with iris species.
-- Petal Width is the most influential feature in the Decision Tree model.
-- KNN and Decision Tree achieved 100% accuracy on the test dataset.
-- Logistic Regression achieved 96.67% accuracy.
+## Model Evaluation & Key Findings
 
-## Conclusion
-This project demonstrates the implementation of supervised machine learning classification techniques, from data exploration and preprocessing to model evaluation.
+The evaluation results show that K-Nearest Neighbors (KNN) and Decision Tree achieved 100% accuracy on the 30-record test dataset, while Logistic Regression achieved 96.67%.
 
-The results highlight how different classification algorithms can be applied to identify patterns and predict categories from structured datasets.
+Although KNN and Decision Tree achieved perfect classification on the selected test split, this result should not be interpreted as a guarantee of perfect performance on unseen real-world data.
 
-Further improvements can include cross-validation, hyperparameter tuning, and additional evaluation techniques to assess model generalization.
+Given the relatively small dataset, further validation using Stratified 5-Fold Cross-Validation is recommended to assess model consistency and generalization capability.
+
+The final model selection should consider cross-validation performance, precision, recall, F1-score, and model stability rather than relying solely on test accuracy.
